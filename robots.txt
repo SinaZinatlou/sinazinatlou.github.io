@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://sinazlou.github.io/sitemap.xml
