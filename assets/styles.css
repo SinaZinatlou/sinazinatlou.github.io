@@ -89,3 +89,15 @@ textarea{resize:vertical;min-height:140px}.list-summary{color:var(--muted);font-
 .pub-thumb img{width:100%;height:100%;object-fit:contain}
 .pub-thumb figcaption{font-size:.68rem;color:var(--muted);margin-top:5px;line-height:1.25}
 @media(max-width:700px){.pub-row.has-thumb{grid-template-columns:44px minmax(0,1fr) 72px;gap:10px}.pub-row.has-thumb .pub-thumb{grid-column:3;grid-row:1}.pub-row.has-thumb .pub-body{grid-column:2;grid-row:1}.pub-row.has-thumb .pub-link{grid-column:2}.pub-thumb a{height:60px}}
+
+/* Paired research imagery and published graphical abstracts */
+.hero-evidence{display:grid;gap:14px;min-width:0}
+.hero-evidence .hero-media{padding:10px;border-radius:17px}
+.hero-evidence .hero-figure-link{display:block;border-radius:10px;overflow:hidden}
+.hero-evidence .hero-media img{display:block;width:100%;height:auto;max-height:300px;aspect-ratio:auto;object-fit:contain;background:#fff;border-radius:10px}
+.hero-evidence .hero-media:nth-child(2) img{max-height:188px}
+.hero-evidence .hero-media figcaption{padding:9px 5px 3px}
+.pub-thumb.graphical-abstract a{background:#fff}
+@media(min-width:701px){.pub-row.has-thumb{grid-template-columns:64px 144px minmax(0,1fr) 106px}.pub-thumb a{height:94px}}
+@media(max-width:700px){.pub-row.has-graphical-abstract{grid-template-columns:44px minmax(0,1fr);gap:10px}.pub-row.has-graphical-abstract .pub-thumb{grid-column:2;grid-row:2;max-width:230px}.pub-row.has-graphical-abstract .pub-thumb a{height:110px}.pub-row.has-graphical-abstract .pub-link{grid-row:3}}
+@media(max-width:770px){.hero-evidence .hero-media img{max-height:none}.hero-evidence .hero-media:nth-child(2) img{max-height:none}}
